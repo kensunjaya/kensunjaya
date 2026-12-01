@@ -1,30 +1,105 @@
-<h1 align="center"><b>Hi , I'm Kenneth Sunjaya </b><img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"></h1>
+<h1 align="center">Kenneth Sunjaya</h1>
+
 <p align="center">
-<img src="https://readme-typing-svg.herokuapp.com/?font=Bitcount+Grid+Double&color=FFBC0D&size=28&center=true&vCenter=true&width=900&height=100&lines=A+Self-Taught+Software+Engineer;An+Undergraduate+Computer+Science+Student;Focusing+on+Mobile+and+Web+Development" />
+  <strong>Software Engineer · Full-Stack Developer · AI & IoT Enthusiast</strong>
 </p>
 
-# 💫 About Me:
-👨‍💻 A self-taught **Software Engineer**  
+<p align="center">
+  Computer Science at BINUS University, Indonesia
+</p>
 
-🧠 Currently focusing on AI and Machine Learning tasks  
+<p align="center">
+  <a href="https://kennethsunjaya.com">
+    <img src="https://img.shields.io/badge/Portfolio-2563EB?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" />
+  </a>
+  <a href="https://www.linkedin.com/in/kenneth-sunjaya/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://github.com/kensunjaya">
+    <img src="https://img.shields.io/badge/GitHub-24292F?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+</p>
 
-📫 Reach me on [LinkedIn](https://www.linkedin.com/in/kenneth-sunjaya/)
+---
 
-📃 Website <a href="https://kennethsunjaya.com" target="_blank">kennethsunjaya.com</a>
+## About Me
 
-[![](https://visitcount.itsvg.in/api?id=kensunjaya&icon=0&color=0)](https://visitcount.itsvg.in)
+I'm a software engineer based in Indonesia with an interest in full-stack development, artificial intelligence, and embedded systems.
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/kensunjaya) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kenneth-sunjaya-314491261) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@kensunjaya)
+I enjoy building software from the ground up, from designing user interfaces and backend architectures to deploying applications and managing infrastructure.
 
+- Building full-stack web applications and business management systems.
+- Exploring large language models, AI agents, and the Model Context Protocol (MCP).
+- Developing IoT systems that connect software with physical devices.
+- Experimenting with self-hosted infrastructure and local AI inference.
 
-<img src="https://komarev.com/ghpvc/?username=kensunjaya&color=blue&style=flat-square" alt="kensunjaya's profile views" />
+## Selected Projects
 
+| Project | Description | Technologies |
+| :--- | :--- | :--- |
+| **Pareto** | A multi-tenant POS and business management platform. (TBA) | Next.js, NestJS, PostgreSQL |
+| **Coalachat** | A self-hosted AI chat platform with local LLM inference and MCP integrations. | Next.js, Ollama, PostgreSQL |
+| [**HORUS AI**](https://github.com/kensunjaya/Horus-AI) | An AI-powered computer vision system for illegal parking detection. | Python, YOLO, Deep Learning |
+| [**Chroma War**](https://github.com/kensunjaya/chroma-war) | A real-time multiplayer strategy game with a Minimax-based AI opponent. | Next.js, TypeScript, WebSocket |
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white) ![GraphQL](https://img.shields.io/badge/-GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Kotlin](https://img.shields.io/badge/kotlin-%237F52FF.svg?style=for-the-badge&logo=kotlin&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Apollo-GraphQL](https://img.shields.io/badge/-ApolloGraphQL-311C87?style=for-the-badge&logo=apollo-graphql) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-3982CE?style=for-the-badge&logo=Prisma&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Socket.io](https://img.shields.io/badge/Socket.io-black?style=for-the-badge&logo=socket.io&badgeColor=010101) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
+More projects and experiments are available on my [portfolio](https://kennethsunjaya.com) and [GitHub repositories](https://github.com/kensunjaya?tab=repositories).
 
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=kensunjaya&theme=github_dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://github-readme-streak-stats.herokuapp.com?user=kensunjaya&theme=dark&card_width=450&ring=4B8EDA&fire=EB8F37&currStreakLabel=EB8F37&background=EB545400)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=kensunjaya&theme=github_dark&card_width=450&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+## Technical Stack
+
+### Languages
+
+<img src="https://skillicons.dev/icons?i=ts,js,py,java,c,cpp,dart&perline=10" alt="TypeScript, JavaScript, Python, Java, C, C++, Dart" />
+
+### Web & Mobile Development
+
+<img src="https://skillicons.dev/icons?i=nextjs,react,angular,tailwind,nodejs,nestjs,express,dotnet,flutter&perline=10" alt="Next.js, React, Angular, Tailwind CSS, Node.js, NestJS, Express, .NET, Flutter" />
+
+### Databases & APIs
+
+<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,prisma,firebase&perline=10" alt="PostgreSQL, MySQL, MongoDB, Prisma, Firebase" />
+
+### Artificial Intelligence & IoT
+
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv,arduino,raspberrypi&perline=10" alt="PyTorch, TensorFlow, OpenCV, Arduino, Raspberry Pi" />
+
+### Infrastructure & Development Tools
+
+<img src="https://skillicons.dev/icons?i=linux,ubuntu,docker,cloudflare,vercel,git,github,vscode&perline=10" alt="Linux, Ubuntu, Docker, Cloudflare, Vercel, Git, GitHub, VS Code" />
+
+## GitHub Statistics
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=kensunjaya&theme=github_dark" />
+    <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=kensunjaya&theme=github" alt="Repositories per language" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=kensunjaya&theme=github_dark" />
+    <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=kensunjaya&theme=github" alt="Most committed languages" />
+  </picture>
+</p>
+
+## Contribution Streak
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=kensunjaya&theme=github-dark-blue&hide_border=true" />
+    <img width="75%" src="https://streak-stats.demolab.com/?user=kensunjaya&theme=default&hide_border=true" alt="GitHub contribution streak" />
+  </picture>
+</p>
+
+---
+
+<p align="center">
+  <a href="https://kennethsunjaya.com">kennethsunjaya.com</a>
+  &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/kenneth-sunjaya/">LinkedIn</a>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=kensunjaya&label=Profile%20views&color=2563eb&style=flat-square" alt="Profile views" />
+</p>
+
+<!-- PROFILE FOOTER -->
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1D4ED8,100:60A5FA&height=100&section=footer" alt="" />
